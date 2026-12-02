@@ -1,10 +1,16 @@
-# \<h1 align="center">Hi 👋, I'm Sajjad Ali\</h1>
 
-\<h3 align="center">🚀 Experienced Flutter Developer | 3+ Years Experience\</h3>
+<h1 align="center">Hi 👋, I'm Sajjad Ali</h1>
 
-\<p align="center">   Building beautiful, scalable and high-performance   mobile applications for Android & iOS. \</p>
+<h3 align="center">🚀 Experienced Flutter Developer | 3+ Years Experience</h3>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com/?lines=Flutter+Developer;3%2B+Years+Experience;Firebase+%26+Supabase;Mobile+App+Developer&center=true&width=500&height=45](https://readme-typing-svg.herokuapp.com/?lines=Flutter+Developer;3%2B+Years+Experience;Firebase+%26+Supabase;Mobile+App+Developer\&center=true\&width=500\&height=45)"> \</p>
+<p align="center">
+  Building beautiful, scalable and high-performance
+  mobile applications for Android & iOS.
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Flutter+Developer;3%2B+Years+Experience;Firebase+%26+Supabase;Mobile+App+Developer&center=true&width=500&height=45" alt="Typing SVG">
+</p>
 
 ---
 
@@ -53,7 +59,9 @@ The Islamia University of Bahawalpur
 
 ## 🛠️ Technical Skills
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=flutter,dart,firebase,supabase,git,github,androidstudio,vscode](https://skillicons.dev/icons?i=flutter,dart,firebase,supabase,git,github,androidstudio,vscode)" /> \</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,supabase,git,github,androidstudio,vscode" alt="Tech Stack">
+</p>
 
 ### Core Expertise
 
@@ -105,25 +113,30 @@ Here are some of the mobile applications I've worked on:
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=teammates175&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=teammates175\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=teammates175&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=teammates175\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=teammates175&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=teammates175&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages">
+</p>
 
 ---
 
 ## 🔥 GitHub Contribution Streak
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=teammates175&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=teammates175\&theme=tokyonight\&hide_border=true)"/> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=teammates175&theme=tokyonight&hide_border=true" alt="GitHub Streak">
+</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/sajjad-ali-6aa03a216/](https://www.linkedin.com/in/sajjad-ali-6aa03a216/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/teammates175](https://github.com/teammates175)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/sajjad-ali-6aa03a216/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+  </a>
+  <a href="https://github.com/teammates175">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+</p>
 
-\<h3 align="center">💻 Let's Build Something Amazing Together! 🚀\</h3>
+<h3 align="center">💻 Let's Build Something Amazing Together! 🚀</h3>
